@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 
-const API = "http://localhost:5000/api/notes";
+const API = "http://localhost:3000/api/notes";
 
 function App() {
   const [notes, setNotes] = useState([]);
