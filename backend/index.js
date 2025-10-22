@@ -1,7 +1,7 @@
 const express = require('express')
 const app = express()
 const port = 3000
-const 
+const cors=require("cors");
 const NotesRoutes=require('./Router/NotesRoutes');
 const mongoose = require('mongoose');
 
@@ -15,7 +15,7 @@ async function main() {
 
 
 }
-// app.use(cros());
+app.use(cors());
 app.use("/Api/notes",NotesRoutes);
 app.get('/', (req, res) => res.send('Hello World!'))
 app.listen(port, () => console.log(`Example app listening on port ${port}!`))
